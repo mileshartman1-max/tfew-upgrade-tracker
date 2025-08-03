@@ -1,0 +1,22 @@
+{
+  "hq": {
+    "name": "Headquarters",
+    "type": "core",
+    "unlockHQ": 1,
+    "maxLevel": 20,
+    "levels": {
+      "1": { "alloy": 0, "energon": 0, "time": "0h" },
+      "2": { "alloy": 2000, "energon": 1000, "time": "3h" }
+    }
+  },
+  "laser_turret": {
+    "name": "Laser Turret",
+    "type": "defense",
+    "unlockHQ": 2,
+    "maxLevel": 20,
+    "levels": {
+      "1": { "alloy": 1000, "energon": 500, "time": "1h" },
+      "2": { "alloy": 1500, "energon": 750, "time": "2h" }
+    }
+  }
+}

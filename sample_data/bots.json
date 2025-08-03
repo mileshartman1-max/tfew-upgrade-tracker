@@ -1,0 +1,26 @@
+{
+  "optimus_prime": {
+    "name": "Optimus Prime",
+    "faction": "Autobot",
+    "class": "Warrior",
+    "maxLevel": 70,
+    "stars": [3, 4, 5],
+    "levels": {
+      "1": { "xp": 0, "spark": 0 },
+      "2": { "xp": 100, "spark": 50 },
+      "3": { "xp": 200, "spark": 100 }
+    }
+  },
+  "megatron": {
+    "name": "Megatron",
+    "faction": "Decepticon",
+    "class": "Warrior",
+    "maxLevel": 70,
+    "stars": [3, 4, 5],
+    "levels": {
+      "1": { "xp": 0, "spark": 0 },
+      "2": { "xp": 100, "spark": 50 },
+      "3": { "xp": 200, "spark": 100 }
+    }
+  }
+}
